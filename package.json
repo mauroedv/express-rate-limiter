@@ -1,0 +1,13 @@
+{
+  "name": "express-rate-limiter",
+  "version": "1.0.0",
+  "description": "Fixed-window, per-user rate limiting middleware for Express (no third-party rate-limit libs).",
+  "type": "module",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": { "express": "^4.21.2" }
+}
